@@ -1,0 +1,141 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    /* Linear gradient background using your two colors */
+    background: linear-gradient(135deg, #2c2f38 0%, #1a1c22 100%);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+/* Input Section Container */
+div:first-of-type {
+    background: #2c2f38;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    margin-bottom: 30px;
+    border: 1px solid #ffed00;
+}
+
+input {
+    width: 250px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #1a1c22;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 4px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #ffed00;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ffed00;
+    color: #2c2f38;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.02);
+    filter: brightness(0.9);
+}
+
+/* To-Do List Container */
+#emptyContainer {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Individual To-Do Item (The "Bottle of Blocks") */
+#emptyContainer>div {
+    background: #2c2f38;
+    border-left: 5px solid #ffed00;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    animation: fadeIn 0.3s ease-in;
+}
+
+/* Task Title */
+#emptyContainer>div>div:first-child {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #ffed00;
+    margin-bottom: 5px;
+}
+
+/* Description Text */
+#emptyContainer>div>div:nth-child(2) {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+/* "Mark as Done" button inside the list */
+#emptyContainer button {
+    background: transparent;
+    border: 1px solid #ffed00;
+    color: #ffed00;
+    font-size: 0.8rem;
+    width: auto;
+    padding: 5px 10px;
+}
+
+#emptyContainer button:hover {
+    background: #ffed00;
+    color: #2c2f38;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Style for the new delete button */
+#emptyContainer .delete-btn {
+    background: transparent;
+    border: 1px solid #ff4444;
+    /* Red border for delete */
+    color: #ff4444;
+    font-size: 0.8rem;
+    width: auto;
+    padding: 5px 10px;
+    margin-left: 10px;
+    /* Space between the two buttons */
+}
+
+#emptyContainer .delete-btn:hover {
+    background: #c83838;
+    color: white;
+}
+
+.delete-btn {
+    display: none;
+    /* Hidden by default */
+}
